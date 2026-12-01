@@ -1,13 +1,15 @@
 void main() {
     String name = "Joshua";
     int age = 19;
-    double generalAverage = 99.53;
+    String course = "BSIT";
+    String school = "PHINMA COC";
     bool isEnrolled = true;
-    final schoolName = "PHINMA COC";
 
+    print("===== STUDENT INFORMATION =====\n");
+    
     print("Name: $name");
     print("Age: $age");
-    print("General Average: $generalAverage");
-    print("Enrolled: $isEnrolled");
-    print("School: $schoolName");
+    print("Course: $course");
+    print("School: $school");
+    print("Currently Enrolled: $isEnrolled");;
 }
