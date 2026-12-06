@@ -8,7 +8,7 @@
             "name": "Dart & Flutter",
             "request": "launch",
             "type": "dart",
-            "program": "${workspaceFolder}/D1_DART.dart"
+            "program": "${workspaceFolder}/D6_DART_P12.dart"
         }
     ]
 }
