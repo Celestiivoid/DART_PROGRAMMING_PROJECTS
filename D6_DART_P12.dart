@@ -1,6 +1,6 @@
 void main() {
   print("================================");
-  print("   STUDENT MANAGEMENT SYSTEM");
+  print("   STUDENT MANAGEMENT SYSTEM    ");
   print("================================\n");
 
   List<String> students = [
