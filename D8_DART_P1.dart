@@ -48,7 +48,7 @@ String result) {
   print("School: $school\n");
 
   print("Grades:");
-  print(g1);
+  print(g1); 
   print(g2);
   print(g3);
 

@@ -1,0 +1,33 @@
+const String match = "MATCH";
+const String noMatch = "NO MATCH";
+
+void headers(Function callHeader) {
+  callHeader();
+}
+
+void processStudent(List<String> students,Function callback) {
+  for(String std in students) {
+
+    if(std.startsWith("J")) {
+      callback("$std - $match");
+    } else {
+      callback("$std - $noMatch");
+    }
+  }
+}
+void main() {
+  List<String> students = [
+  "Joshua",
+  "Pearl",
+  "John",
+  "Michael"
+  ];
+
+  headers(() {
+    print("===== STUDENT NAME CHECKER =====\n");
+  });
+
+  processStudent(students,(String std) {
+    print(std);
+  });
+}
