@@ -29,7 +29,7 @@ void formatHeader(Function format) {
 void formatStudent(List<String> student, Function callback) {
   var filter = student.map((std) {
     return std.toUpperCase();
-  });
+  }).toList();
 
   filter.forEach((std) {
     callback(std);
