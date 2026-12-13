@@ -9,7 +9,11 @@ void main() {
   ];
 
   headers(() {
-    print("===== STUDENT NAME FILTER V2 =====");
+    print("===== STUDENT NAME FILTER V2 =====\n");
+  });
+
+  filterHead(() {
+    print("Filtered Students:");
   });
 
   filterStudents(students,(String student) {
@@ -21,12 +25,18 @@ void headers(Function head) {
   head();
 }
 
+void filterHead(Function filt) {
+  filt();
+}
+
 void filterStudents(List<String> student, Function callback) {
   var filter = student.where((std) {
     return std.startsWith("J");
-  });
+  }).toList();
 
-  for(var filt in filter) {
+  filter.forEach((filt) {
     callback(filt);
-  }
+  });
+  
+  callback("\nTotal Matches: ${filter.length}");
 }
