@@ -29,8 +29,6 @@ class Airplane implements Flyable {
 }
 
 class Fish implements Swimmable {
-
-  @override
   void swim() {
     print("\nI am a fish and i can only swim!");
   }

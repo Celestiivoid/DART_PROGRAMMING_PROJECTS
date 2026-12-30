@@ -10,7 +10,7 @@
             "name": "Dart & Flutter",
             "request": "launch",
             "type": "dart",
-            "program": "${workspaceFolder}/DAY 20/D20_DART_P5.dart"
+            "program": "${workspaceFolder}/DAY 21/D21_DART_P1.dart"
         }
     ]
 }
