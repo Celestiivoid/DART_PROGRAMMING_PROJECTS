@@ -12,12 +12,12 @@ class GCash implements Payable,Refundable {
   GCash(this.amount);
 
   @override
-  pay() {
+  void pay() {
     print("Paid $amount using gcash.");
   }
 
   @override
-  refund() {
+  void refund() {
     print("Refunded $amount through gcash.");
   }
 }
@@ -28,7 +28,7 @@ class Cash implements Payable {
   Cash(this.amount);
 
   @override
-  pay() {
+  void pay() {
     print("Paid $amount using cash.");
   }
 
@@ -40,12 +40,12 @@ class CreditCard implements Payable,Refundable {
   CreditCard(this.amount);
 
   @override
-  pay() {
+  void pay() {
     print("Paid $amount through credit card.");
   }
 
   @override
-  refund() {
+  void refund() {
     print("Refunded $amount through credit card.");
   }
 }
@@ -58,5 +58,9 @@ void main() {
 
   for(int i = 0; i < payable.length; i++) {
     payable[i].pay();
+
+    if(payable[i] is Refundable) {
+      (payable[i] as Refundable).refund();
+    }
   }
 }
